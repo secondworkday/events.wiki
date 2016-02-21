@@ -35,7 +35,7 @@ _Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jer
 
 ## Event
 
-Description goes here.
+Description of Event goes here.
 
 **Events Reference**
 * ID - description of the item
@@ -50,7 +50,7 @@ Description goes here.
 
 ## EventSession
 
-Description goes here.
+Description EventSession goes here.
 
 **EventSession Reference**
 * ID - description of the item
@@ -68,7 +68,7 @@ Description goes here.
 
 ## ParticipantGroup
 
-Description goes here.
+Description ParticipantGroup goes here.
 
 **ParticipantGroup Reference**
 * ID - description of the item
@@ -81,7 +81,7 @@ Description goes here.
 
 ## Participant
 
-Description goes here.
+Description of Participant goes here.
 
 **Participant Reference**
 * ID - description of the item
@@ -94,7 +94,7 @@ Description goes here.
 
 ## EventParticipant
 
-Description goes here.
+Description of EventParticipant goes here.
 
 **EventParticipant Reference**
 * ID - description of the item
