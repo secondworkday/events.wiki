@@ -4,7 +4,7 @@
 
 Description goes here.
 
-### Tenants Reference
+**Tenants Reference**
 * Item - description of the item
 * Item - description of the item
 * Item - description of the item
@@ -13,7 +13,7 @@ Description goes here.
 
 Description goes here.
 
-### Users Reference
+**Users Reference**
 * Item - description of the item
 * Item - description of the item
 * Item - description of the item
@@ -22,7 +22,7 @@ Description goes here.
 
 Description goes here.
 
-### Events Reference
+**Events Reference**
 * Item - description of the item
 * Item - description of the item
 * Item - description of the item
@@ -31,7 +31,7 @@ Description goes here.
 
 Description goes here.
 
-### Sessions Reference
+**Sessions Reference**
 * Item - description of the item
 * Item - description of the item
 * Item - description of the item
@@ -40,7 +40,7 @@ Description goes here.
 
 Description goes here.
 
-### Participant Groups Reference
+**Participant Groups Reference**
 * Item - description of the item
 * Item - description of the item
 * Item - description of the item
@@ -49,7 +49,7 @@ Description goes here.
 
 Description goes here.
 
-### Participants Reference
+**Participants Reference**
 * Item - description of the item
 * Item - description of the item
 * Item - description of the item
@@ -58,7 +58,7 @@ Description goes here.
 
 Description goes here.
 
-### Event Participants Reference
+**Event Participants Reference**
 * Item - description of the item
 * Item - description of the item
 * Item - description of the item
