@@ -1,12 +1,12 @@
 # The core concepts of SWD Events
 
-*[Tenants](#tenants)
-*[Users](#users)
-*[Events](#events)
-*[Sessions](#sessions)
-*[Participant Groups](#participant-groups)
-*[Participants](#participants)
-*[Event Participants](#event-participants)
+* [Tenants](#tenants)
+* [Users](#users)
+* [Events](#events)
+* [Sessions](#sessions)
+* [Participant Groups](#participant-groups)
+* [Participants](#participants)
+* [Event Participants](#event-participants)
 
 ## Tenants
 
