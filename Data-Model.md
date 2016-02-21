@@ -1,0 +1,1 @@
+Here are the things we care about in SWD Events:
