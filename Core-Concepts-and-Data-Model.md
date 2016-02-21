@@ -3,7 +3,7 @@
 * [Tenant](#tenant)
 * [User](#user)
 * [Event](#event)
-* [EventSession](#session)
+* [EventSession](#eventsession)
 * [ParticipantGroup](#participantgroup)
 * [Participant](#participant)
 * [EventParticipant](#eventparticipant)
