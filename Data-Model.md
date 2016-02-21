@@ -1,9 +1,6 @@
 # The core concepts of SWD Events
 
-[[Tenants|tenants]]
-Users
-
-## [Tenants]
+## Tenants
 
 Description goes here.
 
