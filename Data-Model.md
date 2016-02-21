@@ -12,7 +12,7 @@
 
 A tenant is one paying customer, or one group of users.
 
-Ex. Assistance League Eastside is a tenant
+_Ex. Assistance League Eastside is a tenant_
 
 **Tenants Reference**
 * ID - description of the item
@@ -24,7 +24,7 @@ Ex. Assistance League Eastside is a tenant
 
 Users have accounts and can sign in to the app.  Some users have credentials (i.e. an email and password) while others may be able to sign in with just a special link or access code.
 
-Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jerry the Volunteer is a user
+_Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jerry the Volunteer is a user_
 
 **Users Reference**
 * ID - description of the item
