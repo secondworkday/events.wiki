@@ -54,7 +54,7 @@ _Ex. If a tenant is going to host three sessions in the Fall of 2016, they shoul
 
 An EventSession refers to a single session that occurs within an Event.
 
-_Ex. A team might host a shopping night at a Fred Meyer store on October 1, 2016.  That would be one EventSession, or just "session" for short, and it would be part of the Fall 2016 event.
+_Ex. A team might host a shopping night at a Fred Meyer store on October 1, 2016.  That would be one EventSession, or just "session" for short, and it would be part of the Fall 2016 event._
 
 **EventSession Reference**
 * ID - description of the item
