@@ -49,33 +49,61 @@ Description goes here.
 Description goes here.
 
 **EventSession Reference**
-* Item - description of the item
-* Item - description of the item
-* Item - description of the item
+* ID - description of the item
+* CreatedTimestamp - description of the item
+* LastModifiedTimestamp - description of the item
+* Name - description of the item
+* Overview - description of the item
+* Location - description of the item
+* StartDate - description of the item
+* EndDate - description of the item
+* CheckInOpen - description of the item
+* ParticipantGoal - description of the item
+* ParticipantCapacity - description of the item
+* EventID - description of the item
 
 ## ParticipantGroup
 
 Description goes here.
 
 **ParticipantGroup Reference**
-* Item - description of the item
-* Item - description of the item
-* Item - description of the item
+* ID - description of the item
+* CreatedTimestamp - description of the item
+* LastModifiedTimestamp - description of the item
+* Name - description of the item
+* ContactName - description of the item
+* Overview - description of the item
+* BadgeName - description of the item
 
-## Participants
+## Participant
 
 Description goes here.
 
-**Participants Reference**
-* Item - description of the item
-* Item - description of the item
-* Item - description of the item
+**Participant Reference**
+* ID - description of the item
+* CreatedTimestamp - description of the item
+* LastModifiedTimestamp - description of the item
+* FirstName - description of the item
+* LastName - description of the item
+* Gender - description of the item
+* ParticipantGroupID - description of the item
 
 ## EventParticipant
 
 Description goes here.
 
 **EventParticipant Reference**
-* Item - description of the item
-* Item - description of the item
-* Item - description of the item
+* ID - description of the item
+* ParticipantID - description of the item
+* CreatedTimestamp - description of the item
+* LastModifiedTimestamp - description of the item
+* FirstName - description of the item
+* LastName - description of the item
+* Gender - description of the item
+* Grade - description of the item
+* CheckInTimestamp - description of the item
+* CheckOutTimestamp - description of the item
+* DonationLimit - description of the item
+* DonationAmount - description of the item
+* EventID - description of the item
+* EventSessionID - description of the item
