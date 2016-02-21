@@ -35,7 +35,9 @@ _Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jer
 
 ## Event
 
-Description of Event goes here.
+An event refers to the activities and time surrounding a series of one or more sessions.
+
+_Ex. If a tenant is going to host three sessions in the Fall of 2016, they should create a "Fall 2016" event and add all of the sessions during that season to the event._
 
 **Events Reference**
 * ID - description of the item
