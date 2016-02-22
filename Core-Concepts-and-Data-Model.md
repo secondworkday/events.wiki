@@ -12,7 +12,9 @@
 
 A `Tenant` is one paying customer, or one group of users.
 
-_Ex. Assistance League Eastside is a tenant_
+_Ex. Assistance League Eastside is a tenant._
+
+_Ex. The Greenville Soccer Club is a tenant._
 
 **Tenant Reference**
 * `ID` - description of the item
