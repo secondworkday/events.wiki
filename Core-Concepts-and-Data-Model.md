@@ -14,7 +14,7 @@ A tenant is one paying customer, or one group of users.
 
 _Ex. Assistance League Eastside is a tenant_
 
-**Tenants Reference**
+**Tenant Reference**
 * ID - description of the item
 * Address - description of the item
 * Website - description of the item
@@ -26,7 +26,7 @@ Users have accounts and can sign in to the app.  Some users have credentials (i.
 
 _Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jerry the Volunteer is a user_
 
-**Users Reference**
+**User Reference**
 * ID - description of the item
 * Title - description of the item
 * Organization - description of the item
@@ -39,7 +39,7 @@ An event refers to the activities and time surrounding a series of one or more s
 
 _Ex. If a tenant is going to host three nights of shopping in the Fall of 2016, they should create a "Fall 2016" event and add all three nights to the event._
 
-**Events Reference**
+**Event Reference**
 * ID - description of the item
 * CreatedTimestamp - description of the item
 * LastModifiedTimestamp - description of the item
