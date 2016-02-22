@@ -87,9 +87,9 @@ _Ex. All of the students who go to East Lake Elementary would be part of the sam
 
 ## Participant
 
-A Participant is typically a person who will attend a session during an event.
+A Participant is a person who may attend a session during an event.
 
-_Ex. A student who is signed up to attend a shopping night is a participant._
+_Ex. A student is typically a participant.  They might not yet be assigned to a shopping night, but once they are assigned then they become an "EventParticipant" instead of just a "Participant."_
 
 **Participant Reference**
 * ID - description of the item
@@ -102,7 +102,9 @@ _Ex. A student who is signed up to attend a shopping night is a participant._
 
 ## EventParticipant
 
-Description of EventParticipant goes here.
+A EventParticipant is typically a person who will attend or has attended a session during an event.
+
+_Ex. A student who is signed up to attend a shopping night is a participant._
 
 **EventParticipant Reference**
 * ID - description of the item
