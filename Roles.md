@@ -1,10 +1,11 @@
 The SWD Events app comes with several different types of roles built in.  Users can have one or more roles assigned to them.  These are not necessarily mutually exclusive. For example, an Event Manager could also be a Tenant Admin.
 
+**Standard User Roles**
 * [Event Manager](#event-manager)
 * [ParticipantGroup Contact](#participantgroup-contact)
 * [Volunteer](#volunteer)
 
-
+**Admin User Roles**
 * [Security Admin](#security-admin)
 * [System Admin](#system-admin)
 * [Operations Admin](#operations-admin)
