@@ -4,6 +4,7 @@ The SWD Events app comes with several different types of roles built in.  Users 
 * [ParticipantGroup Contact](#participantgroup-contact)
 * [Volunteer](#volunteer)
 
+
 * [Security Admin](#security-admin)
 * [System Admin](#system-admin)
 * [Operations Admin](#operations-admin)
