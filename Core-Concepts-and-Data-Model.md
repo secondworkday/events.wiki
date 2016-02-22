@@ -102,9 +102,9 @@ _Ex. A student is typically a participant.  They might not yet be assigned to a 
 
 ## EventParticipant
 
-A EventParticipant is typically a person who will attend or has attended a session during an event.
+A EventParticipant is a person who is expected to attend or has attended a session.  They have been assigned to a session in an event.
 
-_Ex. A student who is signed up to attend a shopping night is a participant._
+_Ex. A student who is signed up to attend a shopping night is an EventParticipant.  A student who has a record in the system but has not been assigned to any specific event is just a Participant._
 
 **EventParticipant Reference**
 * ID - description of the item
