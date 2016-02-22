@@ -4,7 +4,7 @@ The SWD Events app utilizes several libraries and frameworks, and is built upon 
 
 * [Angular Material](https://material.angularjs.org/latest/)
 * [AngularJS](https://angularjs.org/)
-* MS Utility
+* MS Utility (a proprietary library provided by Mercer Software)
 * [SignalR](http://www.asp.net/signalr)
 * [ASP.NET](http://www.asp.net/)
 
