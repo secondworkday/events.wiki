@@ -19,8 +19,8 @@ _Ex. The Greenville Soccer Club is a tenant._
 **Tenant Properties**
 * `ID` - a unique identifier for this object
 * `Address` - add address that includes an address1, address2, city, state, and zip code
-* `Website` - description of the item
-* `ClientSettings` - description of the item
+* `Website` - description coming soon
+* `ClientSettings` - description coming soon
 
 ## User
 
@@ -30,10 +30,10 @@ _Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jer
 
 **User Properties**
 * `ID` - a unique identifier for this object
-* `Title` - description of the item
-* `Organization` - description of the item
+* `Title` - description coming soon
+* `Organization` - description coming soon
 * `Address` - add address that includes an address1, address2, city, state, and zip code
-* `Phone` - description of the item
+* `Phone` - description coming soon
 
 ## Event
 
@@ -45,12 +45,12 @@ _Ex. If a tenant is going to host three nights of shopping in the Fall of 2016, 
 * `ID` - a unique identifier for this object
 * `CreatedTimestamp` - a UTC date and time when this object was created
 * `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
-* `Name` - description of the item
-* `Overview` - description of the item
-* `Sponsor` - description of the item
-* `Budget` - description of the item
-* `ParticipantGoal` - description of the item
-* `ParticipantCapacity` - description of the item
+* `Name` - description coming soon
+* `Overview` - description coming soon
+* `Sponsor` - description coming soon
+* `Budget` - description coming soon
+* `ParticipantGoal` - description coming soon
+* `ParticipantCapacity` - description coming soon
 
 ## EventSession
 
@@ -62,15 +62,15 @@ _Ex. A team might host a shopping night at a Fred Meyer store on October 1, 2016
 * `ID` - a unique identifier for this object
 * `CreatedTimestamp` - a UTC date and time when this object was created
 * `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
-* `Name` - description of the item
-* `Overview` - description of the item
-* `Location` - description of the item
-* `StartDate` - description of the item
-* `EndDate` - description of the item
-* `CheckInOpen` - description of the item
-* `ParticipantGoal` - description of the item
-* `ParticipantCapacity` - description of the item
-* `EventID` - description of the item
+* `Name` - description coming soon
+* `Overview` - description coming soon
+* `Location` - description coming soon
+* `StartDate` - description coming soon
+* `EndDate` - description coming soon
+* `CheckInOpen` - description coming soon
+* `ParticipantGoal` - description coming soon
+* `ParticipantCapacity` - description coming soon
+* `EventID` - description coming soon
 
 ## ParticipantGroup
 
@@ -84,10 +84,10 @@ _Ex. All of the players who are on the Alien Invaders soccer team would be part 
 * `ID` - a unique identifier for this object
 * `CreatedTimestamp` - a UTC date and time when this object was created
 * `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
-* `Name` - description of the item
-* `ContactName` - description of the item
-* `Overview` - description of the item
-* `BadgeName` - description of the item
+* `Name` - description coming soon
+* `ContactName` - description coming soon
+* `Overview` - description coming soon
+* `BadgeName` - description coming soon
 
 ## Participant
 
@@ -99,10 +99,10 @@ _Ex. A student is typically a participant.  They might not yet be assigned to a 
 * `ID` - a unique identifier for this object
 * `CreatedTimestamp` - a UTC date and time when this object was created
 * `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
-* `FirstName` - description of the item
-* `LastName` - description of the item
-* `Gender` - description of the item
-* `ParticipantGroupID` - description of the item
+* `FirstName` - description coming soon
+* `LastName` - description coming soon
+* `Gender` - description coming soon
+* `ParticipantGroupID` - description coming soon
 
 ## EventParticipant
 
@@ -112,16 +112,16 @@ _Ex. A student who is signed up to attend a shopping night is an EventParticipan
 
 **EventParticipant Properties**
 * `ID` - a unique identifier for this object
-* `ParticipantID` - description of the item
+* `ParticipantID` - description coming soon
 * `CreatedTimestamp` - a UTC date and time when this object was created
 * `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
-* `FirstName` - description of the item
-* `LastName` - description of the item
-* `Gender` - description of the item
-* `Grade` - description of the item
-* `CheckInTimestamp` - description of the item
-* `CheckOutTimestamp` - description of the item
-* `DonationLimit` - description of the item
-* `DonationAmount` - description of the item
-* `EventID` - description of the item
-* `EventSessionID` - description of the item
+* `FirstName` - description coming soon
+* `LastName` - description coming soon
+* `Gender` - description coming soon
+* `Grade` - description coming soon
+* `CheckInTimestamp` - description coming soon
+* `CheckOutTimestamp` - description coming soon
+* `DonationLimit` - description coming soon
+* `DonationAmount` - description coming soon
+* `EventID` - description coming soon
+* `EventSessionID` - description coming soon
