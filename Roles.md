@@ -1,6 +1,6 @@
-The SWD Events app comes with several different types of roles built in.  Users can have one or more roles assigned to them.
+The SWD Events app comes with several different types of roles built in.  Users can have one or more roles assigned to them.  These are not necessarily mutually exclusive. For example, an Event Manager could also be a Tenant Admin.
 
-## User Roles
+## Standard User Roles
 
 ### Event Manager
 
@@ -14,7 +14,7 @@ Description of the role goes here.
 
 Description of the role goes here.
 
-## Admin Roles
+## Admin User Roles
 
 ### Security Admin
 
