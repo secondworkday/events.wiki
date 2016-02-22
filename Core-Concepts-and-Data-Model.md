@@ -76,6 +76,8 @@ A `ParticipantGroup` is simply a logical grouping of `Participants`.
 
 _Ex. All of the students who go to East Lake Elementary would be part of the same ParticipantGroup, which would be called "East Lake Elementary" and would represent the school._
 
+_Ex. All of the players who are on the Alien Invaders soccer team would be part of the same ParticipantGroup, which would be called "Alien Invaders" and would represent the team._
+
 **ParticipantGroup Reference**
 * `ID` - description of the item
 * `CreatedTimestamp` - description of the item
