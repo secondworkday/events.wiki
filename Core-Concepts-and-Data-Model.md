@@ -19,7 +19,7 @@ _Ex. The Greenville Soccer Club is a tenant._
 **Tenant Properties**
 * `ID` - a unique identifier for this object
 * `Address` - add address that includes an address1, address2, city, state, and zip code
-* `Website` - description coming soon
+* `Website` - a URL representing the entity who owns this Tenant
 * `ClientSettings` - description coming soon
 
 ## User
@@ -32,8 +32,8 @@ _Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jer
 * `ID` - a unique identifier for this object
 * `Title` - description coming soon
 * `Organization` - description coming soon
-* `Address` - add address that includes an address1, address2, city, state, and zip code
-* `Phone` - description coming soon
+* `Address` - add address that includes an `Address1`, `Address2`, `City`, `State`, and `Zip`
+* `Phone` - a phone number for this User
 
 ## Event
 
