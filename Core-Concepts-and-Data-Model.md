@@ -72,7 +72,9 @@ _Ex. A team might host a shopping night at a Fred Meyer store on October 1, 2016
 
 ## ParticipantGroup
 
-Description ParticipantGroup goes here.
+A ParticipantGroup is simply a logical grouping of participants.
+
+_Ex. All of the students who go to East Lake Elementary would be part of the same ParticipantGroup, which would be called "East Lake Elementary" and would represent the school._
 
 **ParticipantGroup Reference**
 * ID - description of the item
