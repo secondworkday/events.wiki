@@ -45,12 +45,12 @@ _Ex. If a tenant is going to host three nights of shopping in the Fall of 2016, 
 * `ID` - a unique identifier for this object
 * `CreatedTimestamp` - a UTC date and time when this object was created
 * `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
-* `Name` - description coming soon
+* `Name` - a custom title for the Event (Ex. 'Fall Series 2016')
 * `Overview` - description coming soon
 * `Sponsor` - description coming soon
-* `Budget` - description coming soon
-* `ParticipantGoal` - description coming soon
-* `ParticipantCapacity` - description coming soon
+* `Budget` - the total amount of money that should be spent during this entire Event
+* `ParticipantGoal` - the total number of Participants that the organizers hope attend, accounting for all of the EventSessions in this Event
+* `ParticipantCapacity` - the total number of Participants that all of the EventSessions in this Event can handle
 
 ## EventSession
 
@@ -62,15 +62,15 @@ _Ex. A team might host a shopping night at a Fred Meyer store on October 1, 2016
 * `ID` - a unique identifier for this object
 * `CreatedTimestamp` - a UTC date and time when this object was created
 * `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
-* `Name` - description coming soon
+* `Name` - a custom title for the EventSession (Ex. 'Middle School Night')
 * `Overview` - description coming soon
 * `Location` - description coming soon
-* `StartDate` - description coming soon
-* `EndDate` - description coming soon
-* `CheckInOpen` - description coming soon
-* `ParticipantGoal` - description coming soon
-* `ParticipantCapacity` - description coming soon
-* `EventID` - description coming soon
+* `StartDate` - a UTC date and time when indicating when this EventSession will begin
+* `EndDate` - a UTC date and time when indicating when this EventSession will end
+* `CheckInOpen` - a boolean that can be turned on by a user to allow Participants to be Checked In
+* `ParticipantGoal` - the number of Participants that the organizers hope attend this EventSession
+* `ParticipantCapacity` - the maximum number of Participants that this EventSession can handle
+* `EventID` - references the Event to which this EventSession belongs
 
 ## ParticipantGroup
 
@@ -84,8 +84,8 @@ _Ex. All of the players who are on the Alien Invaders soccer team would be part 
 * `ID` - a unique identifier for this object
 * `CreatedTimestamp` - a UTC date and time when this object was created
 * `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
-* `Name` - description coming soon
-* `ContactName` - description coming soon
+* `Name` - a custom title for the ParticipantGroup (Ex. 'East Lake Elementary')
+* `ContactName` - the name of a person who can be contacted to reach this ParticipantGroup ('Ex. Laura Jones')
 * `Overview` - description coming soon
 * `BadgeName` - description coming soon
 
@@ -99,10 +99,10 @@ _Ex. A student is typically a participant.  They might not yet be assigned to a 
 * `ID` - a unique identifier for this object
 * `CreatedTimestamp` - a UTC date and time when this object was created
 * `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
-* `FirstName` - description coming soon
-* `LastName` - description coming soon
-* `Gender` - description coming soon
-* `ParticipantGroupID` - description coming soon
+* `FirstName` - the first name of the EventParticipant (Ex. 'Jane')
+* `LastName` - the last name of the EventParticipant (Ex. 'Smith')
+* `Gender` - the gender of the EventParticipant (Ex. 'M' or 'F')
+* `ParticipantGroupID` - the ParticipantGroup to which this Participant belongs
 
 ## EventParticipant
 
@@ -123,5 +123,5 @@ _Ex. A student who is signed up to attend a shopping night is an EventParticipan
 * `CheckOutTimestamp` - a UTC date and time describing when this EventParticipant was officially checked out of the EventSession
 * `DonationLimit` - the amount of money allotted for this EventParticipant
 * `DonationAmount` - the amount of money actually given to this EventParticipant during the EventSession
-* `EventID` - the Event to which this EventParticipant is assigned
-* `EventSessionID` - the EventSession to which this EventParticipant is assigned
+* `EventID` - the Event to which this EventParticipant belongs
+* `EventSessionID` - the EventSession to which this EventParticipant belongs
