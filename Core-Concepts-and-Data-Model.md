@@ -10,9 +10,9 @@
 
 ## Tenant
 
-A tenant is one paying customer, or one group of users.
+A `tenant` is one paying customer, or one group of users.
 
-_Ex. Assistance League Eastside is a tenant_
+_Ex. Assistance League Eastside is a `tenant`_
 
 **Tenant Reference**
 * `ID` - description of the item
@@ -22,9 +22,9 @@ _Ex. Assistance League Eastside is a tenant_
 
 ## User
 
-Users have accounts and can sign in to the app.  Some users have credentials (i.e. an email and password) while others may be able to sign in with just a special link or access code.
+`Users` have accounts and can sign in to the app.  Some `users` have credentials (i.e. an email and password) while others may be able to sign in with just a special link or access code.
 
-_Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jerry the Volunteer is a user_
+_Ex. Jane the System Admin is a `user`, Cindy the Event Manager is a `user`, and Jerry the Volunteer is a `user`_
 
 **User Reference**
 * `ID` - description of the item
@@ -35,9 +35,9 @@ _Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jer
 
 ## Event
 
-An event refers to the activities and time surrounding a series of one or more sessions.
+An `event` refers to the activities and time surrounding a series of one or more `sessions`.
 
-_Ex. If a tenant is going to host three nights of shopping in the Fall of 2016, they should create a "Fall 2016" event and add all three nights to the event._
+_Ex. If a `tenant` is going to host three nights of shopping in the Fall of 2016, they should create a "Fall 2016" `event` and add all three nights to the `event`._
 
 **Event Reference**
 * `ID` - description of the item
