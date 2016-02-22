@@ -115,13 +115,13 @@ _Ex. A student who is signed up to attend a shopping night is an EventParticipan
 * `ParticipantID` - description coming soon
 * `CreatedTimestamp` - a UTC date and time when this object was created
 * `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
-* `FirstName` - description coming soon
-* `LastName` - description coming soon
-* `Gender` - description coming soon
-* `Grade` - description coming soon
-* `CheckInTimestamp` - description coming soon
-* `CheckOutTimestamp` - description coming soon
-* `DonationLimit` - description coming soon
-* `DonationAmount` - description coming soon
-* `EventID` - description coming soon
-* `EventSessionID` - description coming soon
+* `FirstName` - the first name of the EventParticipant (Ex. 'Jane')
+* `LastName` - the last name of the EventParticipant (Ex. 'Smith')
+* `Gender` - the gender of the EventParticipant (Ex. 'M' or 'F')
+* `Grade` - the grade (in school) of the EventParticipant (Ex. 1, 2, or 3)
+* `CheckInTimestamp` - a UTC date and time describing when this EventParticipant was officially checked in to the EventSession
+* `CheckOutTimestamp` - a UTC date and time describing when this EventParticipant was officially checked out of the EventSession
+* `DonationLimit` - the amount of money allotted for this EventParticipant
+* `DonationAmount` - the amount of money actually given to this EventParticipant during the EventSession
+* `EventID` - the Event to which this EventParticipant is assigned
+* `EventSessionID` - the EventSession to which this EventParticipant is assigned
