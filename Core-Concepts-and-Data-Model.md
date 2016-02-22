@@ -17,8 +17,8 @@ _Ex. Assistance League Eastside is a tenant._
 _Ex. The Greenville Soccer Club is a tenant._
 
 **Tenant Properties**
-* `ID` - description of the item
-* `Address` - description of the item
+* `ID` - a unique identifier for this object
+* `Address` - add address that includes an address1, address2, city, state, and zip code
 * `Website` - description of the item
 * `ClientSettings` - description of the item
 
@@ -29,10 +29,10 @@ A `User` has an account and can sign in to the app.  Some users have credentials
 _Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jerry the Volunteer is a user.  Tommy the Participant is not necessarily a user, even though he is a person in real life.  If he cannot sign in and use the app in some way, shape, or form then he is not a user._
 
 **User Properties**
-* `ID` - description of the item
+* `ID` - a unique identifier for this object
 * `Title` - description of the item
 * `Organization` - description of the item
-* `Address` - description of the item
+* `Address` - add address that includes an address1, address2, city, state, and zip code
 * `Phone` - description of the item
 
 ## Event
@@ -42,9 +42,9 @@ An `Event` is a series of one or more sessions.
 _Ex. If a tenant is going to host three nights of shopping in the Fall of 2016, they should create a "Fall 2016" event and add all three nights to the event._
 
 **Event Properties**
-* `ID` - description of the item
-* `CreatedTimestamp` - description of the item
-* `LastModifiedTimestamp` - description of the item
+* `ID` - a unique identifier for this object
+* `CreatedTimestamp` - a UTC date and time when this object was created
+* `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
 * `Name` - description of the item
 * `Overview` - description of the item
 * `Sponsor` - description of the item
@@ -59,9 +59,9 @@ An `EventSession` refers to a single session that occurs within an `Event`.
 _Ex. A team might host a shopping night at a Fred Meyer store on October 1, 2016.  That would be one EventSession, or just "session" for short, and it would be part of the Fall 2016 event._
 
 **EventSession Properties**
-* `ID` - description of the item
-* `CreatedTimestamp` - description of the item
-* `LastModifiedTimestamp` - description of the item
+* `ID` - a unique identifier for this object
+* `CreatedTimestamp` - a UTC date and time when this object was created
+* `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
 * `Name` - description of the item
 * `Overview` - description of the item
 * `Location` - description of the item
@@ -81,9 +81,9 @@ _Ex. All of the students who go to East Lake Elementary would be part of the sam
 _Ex. All of the players who are on the Alien Invaders soccer team would be part of the same ParticipantGroup, which would be called "Alien Invaders" and would represent the team._
 
 **ParticipantGroup Properties**
-* `ID` - description of the item
-* `CreatedTimestamp` - description of the item
-* `LastModifiedTimestamp` - description of the item
+* `ID` - a unique identifier for this object
+* `CreatedTimestamp` - a UTC date and time when this object was created
+* `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
 * `Name` - description of the item
 * `ContactName` - description of the item
 * `Overview` - description of the item
@@ -96,9 +96,9 @@ A `Participant` is a person who may attend a `Session` during an `Event`.
 _Ex. A student is typically a participant.  They might not yet be assigned to a shopping night, but once they are assigned then they become an "EventParticipant" instead of just a "Participant."_
 
 **Participant Properties**
-* `ID` - description of the item
-* `CreatedTimestamp` - description of the item
-* `LastModifiedTimestamp` - description of the item
+* `ID` - a unique identifier for this object
+* `CreatedTimestamp` - a UTC date and time when this object was created
+* `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
 * `FirstName` - description of the item
 * `LastName` - description of the item
 * `Gender` - description of the item
@@ -111,10 +111,10 @@ A `EventParticipant` is a person who is expected to attend or has attended a `Se
 _Ex. A student who is signed up to attend a shopping night is an EventParticipant.  A student who has a record in the system but has not been assigned to any specific event is just a Participant._
 
 **EventParticipant Properties**
-* `ID` - description of the item
+* `ID` - a unique identifier for this object
 * `ParticipantID` - description of the item
-* `CreatedTimestamp` - description of the item
-* `LastModifiedTimestamp` - description of the item
+* `CreatedTimestamp` - a UTC date and time when this object was created
+* `LastModifiedTimestamp` - a UTC date and time when this object was last modified, either by a user or by the system
 * `FirstName` - description of the item
 * `LastName` - description of the item
 * `Gender` - description of the item
