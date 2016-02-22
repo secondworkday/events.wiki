@@ -30,8 +30,8 @@ _Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jer
 
 **User Properties**
 * `ID` - a unique identifier for this object
-* `Title` - description coming soon
-* `Organization` - description coming soon
+* `Title` - the User's job title or functional role (Ex. 'Event Manager')
+* `Organization` - the relevant organization to which this User belongs (Ex. 'Assistance League Eastside')
 * `Address` - add address that includes an `Address1`, `Address2`, `City`, `State`, and `Zip`
 * `Phone` - a phone number for this User
 
