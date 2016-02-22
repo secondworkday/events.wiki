@@ -15,10 +15,10 @@ A tenant is one paying customer, or one group of users.
 _Ex. Assistance League Eastside is a tenant_
 
 **Tenant Reference**
-* ID - description of the item
-* Address - description of the item
-* Website - description of the item
-* ClientSettings - description of the item
+* `ID` - description of the item
+* `Address` - description of the item
+* `Website` - description of the item
+* `ClientSettings` - description of the item
 
 ## User
 
@@ -27,11 +27,11 @@ Users have accounts and can sign in to the app.  Some users have credentials (i.
 _Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jerry the Volunteer is a user_
 
 **User Reference**
-* ID - description of the item
-* Title - description of the item
-* Organization - description of the item
-* Address - description of the item
-* Phone - description of the item
+* `ID` - description of the item
+* `Title` - description of the item
+* `Organization` - description of the item
+* `Address` - description of the item
+* `Phone` - description of the item
 
 ## Event
 
@@ -40,15 +40,15 @@ An event refers to the activities and time surrounding a series of one or more s
 _Ex. If a tenant is going to host three nights of shopping in the Fall of 2016, they should create a "Fall 2016" event and add all three nights to the event._
 
 **Event Reference**
-* ID - description of the item
-* CreatedTimestamp - description of the item
-* LastModifiedTimestamp - description of the item
-* Name - description of the item
-* Overview - description of the item
-* Sponsor - description of the item
-* Budget - description of the item
-* ParticipantGoal - description of the item
-* ParticipantCapacity - description of the item
+* `ID` - description of the item
+* `CreatedTimestamp` - description of the item
+* `LastModifiedTimestamp` - description of the item
+* `Name` - description of the item
+* `Overview` - description of the item
+* `Sponsor` - description of the item
+* `Budget` - description of the item
+* `ParticipantGoal` - description of the item
+* `ParticipantCapacity` - description of the item
 
 ## EventSession
 
@@ -57,18 +57,18 @@ An EventSession refers to a single session that occurs within an Event.
 _Ex. A team might host a shopping night at a Fred Meyer store on October 1, 2016.  That would be one EventSession, or just "session" for short, and it would be part of the Fall 2016 event._
 
 **EventSession Reference**
-* ID - description of the item
-* CreatedTimestamp - description of the item
-* LastModifiedTimestamp - description of the item
-* Name - description of the item
-* Overview - description of the item
-* Location - description of the item
-* StartDate - description of the item
-* EndDate - description of the item
-* CheckInOpen - description of the item
-* ParticipantGoal - description of the item
-* ParticipantCapacity - description of the item
-* EventID - description of the item
+* `ID` - description of the item
+* `CreatedTimestamp` - description of the item
+* `LastModifiedTimestamp` - description of the item
+* `Name` - description of the item
+* `Overview` - description of the item
+* `Location` - description of the item
+* `StartDate` - description of the item
+* `EndDate` - description of the item
+* `CheckInOpen` - description of the item
+* `ParticipantGoal` - description of the item
+* `ParticipantCapacity` - description of the item
+* `EventID` - description of the item
 
 ## ParticipantGroup
 
@@ -77,13 +77,13 @@ A ParticipantGroup is simply a logical grouping of participants.
 _Ex. All of the students who go to East Lake Elementary would be part of the same ParticipantGroup, which would be called "East Lake Elementary" and would represent the school._
 
 **ParticipantGroup Reference**
-* ID - description of the item
-* CreatedTimestamp - description of the item
-* LastModifiedTimestamp - description of the item
-* Name - description of the item
-* ContactName - description of the item
-* Overview - description of the item
-* BadgeName - description of the item
+* `ID` - description of the item
+* `CreatedTimestamp` - description of the item
+* `LastModifiedTimestamp` - description of the item
+* `Name` - description of the item
+* `ContactName` - description of the item
+* `Overview` - description of the item
+* `BadgeName` - description of the item
 
 ## Participant
 
@@ -92,13 +92,13 @@ A Participant is a person who may attend a session during an event.
 _Ex. A student is typically a participant.  They might not yet be assigned to a shopping night, but once they are assigned then they become an "EventParticipant" instead of just a "Participant."_
 
 **Participant Reference**
-* ID - description of the item
-* CreatedTimestamp - description of the item
-* LastModifiedTimestamp - description of the item
-* FirstName - description of the item
-* LastName - description of the item
-* Gender - description of the item
-* ParticipantGroupID - description of the item
+* `ID` - description of the item
+* `CreatedTimestamp` - description of the item
+* `LastModifiedTimestamp` - description of the item
+* `FirstName` - description of the item
+* `LastName` - description of the item
+* `Gender` - description of the item
+* `ParticipantGroupID` - description of the item
 
 ## EventParticipant
 
@@ -107,17 +107,17 @@ A EventParticipant is a person who is expected to attend or has attended a sessi
 _Ex. A student who is signed up to attend a shopping night is an EventParticipant.  A student who has a record in the system but has not been assigned to any specific event is just a Participant._
 
 **EventParticipant Reference**
-* ID - description of the item
-* ParticipantID - description of the item
-* CreatedTimestamp - description of the item
-* LastModifiedTimestamp - description of the item
-* FirstName - description of the item
-* LastName - description of the item
-* Gender - description of the item
-* Grade - description of the item
-* CheckInTimestamp - description of the item
-* CheckOutTimestamp - description of the item
-* DonationLimit - description of the item
-* DonationAmount - description of the item
-* EventID - description of the item
-* EventSessionID - description of the item
+* `ID` - description of the item
+* `ParticipantID` - description of the item
+* `CreatedTimestamp` - description of the item
+* `LastModifiedTimestamp` - description of the item
+* `FirstName` - description of the item
+* `LastName` - description of the item
+* `Gender` - description of the item
+* `Grade` - description of the item
+* `CheckInTimestamp` - description of the item
+* `CheckOutTimestamp` - description of the item
+* `DonationLimit` - description of the item
+* `DonationAmount` - description of the item
+* `EventID` - description of the item
+* `EventSessionID` - description of the item
