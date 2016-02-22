@@ -18,7 +18,7 @@ The SWD Events app comes with several different types of roles built in.  Users 
 
 Description of the role goes here.
 
-### ParticipantGroup Contact (coming soon)
+### ParticipantGroup Contact
 
 Description of the role goes here.
 
