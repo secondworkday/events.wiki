@@ -26,7 +26,7 @@ _Ex. The Greenville Soccer Club is a tenant._
 
 A `User` has an account and can sign in to the app.  Some users have credentials (i.e. an email and password) while others may be able to sign in with just a special link or access code.
 
-_Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jerry the Volunteer is a user_
+_Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jerry the Volunteer is a user.  Tommy the Participant is not necessarily a user, even though he is a person in real life.  If he cannot sign in and use the app in some way, shape, or form then he is not a user._
 
 **User Reference**
 * `ID` - description of the item
