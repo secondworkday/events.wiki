@@ -1,5 +1,3 @@
-# Libraries, Frameworks, and Dependencies
-
 The SWD Events app utilizes several libraries and frameworks, and is built upon a foundation of services and infrastructure.
 
 ## Libraries and Frameworks
