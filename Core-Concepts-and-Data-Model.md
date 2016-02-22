@@ -87,7 +87,9 @@ _Ex. All of the students who go to East Lake Elementary would be part of the sam
 
 ## Participant
 
-Description of Participant goes here.
+A Participant is typically a person who will attend a session during an event.
+
+_Ex. A student who is signed up to attend a shopping night is a participant._
 
 **Participant Reference**
 * ID - description of the item
