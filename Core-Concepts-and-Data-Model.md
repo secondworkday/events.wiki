@@ -10,9 +10,9 @@
 
 ## Tenant
 
-A `tenant` is one paying customer, or one group of users.
+A `Tenant` is one paying customer, or one group of users.
 
-_Ex. Assistance League Eastside is a `tenant`_
+_Ex. Assistance League Eastside is a tenant_
 
 **Tenant Reference**
 * `ID` - description of the item
@@ -22,9 +22,9 @@ _Ex. Assistance League Eastside is a `tenant`_
 
 ## User
 
-`Users` have accounts and can sign in to the app.  Some `users` have credentials (i.e. an email and password) while others may be able to sign in with just a special link or access code.
+A `User` has an account and can sign in to the app.  Some users have credentials (i.e. an email and password) while others may be able to sign in with just a special link or access code.
 
-_Ex. Jane the System Admin is a `user`, Cindy the Event Manager is a `user`, and Jerry the Volunteer is a `user`_
+_Ex. Jane the System Admin is a user, Cindy the Event Manager is a user, and Jerry the Volunteer is a user_
 
 **User Reference**
 * `ID` - description of the item
@@ -35,9 +35,9 @@ _Ex. Jane the System Admin is a `user`, Cindy the Event Manager is a `user`, and
 
 ## Event
 
-An `event` refers to the activities and time surrounding a series of one or more `sessions`.
+An `Event` refers to the activities and time surrounding a series of one or more `Sessions`.
 
-_Ex. If a `tenant` is going to host three nights of shopping in the Fall of 2016, they should create a "Fall 2016" `event` and add all three nights to the `event`._
+_Ex. If a tenant is going to host three nights of shopping in the Fall of 2016, they should create a "Fall 2016" event and add all three nights to the event._
 
 **Event Reference**
 * `ID` - description of the item
@@ -52,7 +52,7 @@ _Ex. If a `tenant` is going to host three nights of shopping in the Fall of 2016
 
 ## EventSession
 
-An EventSession refers to a single session that occurs within an Event.
+An `EventSession` refers to a single session that occurs within an `Event`.
 
 _Ex. A team might host a shopping night at a Fred Meyer store on October 1, 2016.  That would be one EventSession, or just "session" for short, and it would be part of the Fall 2016 event._
 
@@ -72,7 +72,7 @@ _Ex. A team might host a shopping night at a Fred Meyer store on October 1, 2016
 
 ## ParticipantGroup
 
-A ParticipantGroup is simply a logical grouping of participants.
+A `ParticipantGroup` is simply a logical grouping of `Participants`.
 
 _Ex. All of the students who go to East Lake Elementary would be part of the same ParticipantGroup, which would be called "East Lake Elementary" and would represent the school._
 
@@ -87,7 +87,7 @@ _Ex. All of the students who go to East Lake Elementary would be part of the sam
 
 ## Participant
 
-A Participant is a person who may attend a session during an event.
+A `Participant` is a person who may attend a `Session` during an `Event`.
 
 _Ex. A student is typically a participant.  They might not yet be assigned to a shopping night, but once they are assigned then they become an "EventParticipant" instead of just a "Participant."_
 
@@ -102,7 +102,7 @@ _Ex. A student is typically a participant.  They might not yet be assigned to a 
 
 ## EventParticipant
 
-A EventParticipant is a person who is expected to attend or has attended a session.  They have been assigned to a session in an event.
+A `EventParticipant` is a person who is expected to attend or has attended a `Session`.  By definition, an `EventParticipant` must have been assigned to a `Session` in an `Event`.
 
 _Ex. A student who is signed up to attend a shopping night is an EventParticipant.  A student who has a record in the system but has not been assigned to any specific event is just a Participant._
 
