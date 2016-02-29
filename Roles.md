@@ -2,6 +2,7 @@ The SWD Events app comes with several different types of roles built in.  Users 
 
 **App Roles**
 * [Event Planner](#event-planner)
+* [Session Manager](#session-manager)
 * [ParticipantGroup Contact](#participantgroup-contact)
 * [Volunteer](#volunteer)
 * [Admin](#admin)
@@ -16,6 +17,10 @@ The SWD Events app comes with several different types of roles built in.  Users 
 ## App Roles
 
 ### Event Planner
+
+Description of the role goes here.
+
+### Session Manager
 
 Description of the role goes here.
 
